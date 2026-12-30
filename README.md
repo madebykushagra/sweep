@@ -2,6 +2,10 @@
 
 Tired of old files piling up? Sweep clears them out of the folders you choose.
 
+## Download
+
+[Get the latest version](https://github.com/madebykushagra/sweep/releases/latest). Windows may warn that the app is unrecognised because it isn't code-signed: choose **More info**, then **Run anyway**.
+
 ## Using it
 
 1. Keep `Sweep.exe` in its own folder, such as `Documents\Sweep`. Don't put it inside a folder you want cleaned.
