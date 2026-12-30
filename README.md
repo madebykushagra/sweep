@@ -24,7 +24,7 @@ For the first 7 days, and until you have accepted one cleanup, it asks before ac
 
 Switch off or remove all rules, then delete the folder and `%APPDATA%\Sweep`.
 
-## Building it yourself
+## For developers
 
 Double-click `build.bat`. It uses the C# compiler that already comes with Windows, so there is nothing to install. If the app is running, quit it first.
 
